@@ -17,7 +17,7 @@ weekends.
 
 #### Featured
 
-**[Colonies & Companies](https://github.com/dantowers13/colonies_and_companies)** (Rust, Godot 4)
+**[Colonies & Companies](https://github.com/dantowers13/colonies_and_companies)** (Rust, Godot 4)<br>
 A grand strategy simulation of 1680–1820. It's a headless Rust engine
 that runs 140-year campaigns deterministically, with a Godot client on top
 via GDExtension. Trade flows, commodity cycles, colonial revolts and coalition wars
@@ -25,7 +25,7 @@ come out of the simulation rather than being scripted. The world map is a measur
 8192×4096 province raster built from Natural Earth. 138 tests, several of which
 assert history ("Iceland has no land neighbours").
 
-**[ETW Region Compiler](https://github.com/dantowers13/etw-region-compiler)** (Python, reverse engineering)
+**[ETW Region Compiler](https://github.com/dantowers13/etw-region-compiler)** (Python, reverse engineering)<br>
 Adds new regions and factions to *Empire: Total War* by reverse-engineering
 its undocumented binary campaign files and regenerating the derived structures
 that must stay consistent across them: pathfinding grids, mesh, quadtree, AI
